@@ -4,7 +4,7 @@ i like building stuff that does the boring part for you. lately that's been
 video: teaching a pc to sit through hours of footage so nobody else has to.
 mostly python, a bit of computer vision, way too much ffmpeg.
 
-### currently building → [ClipMint](https://github.com/kleZ799/clipmint)
+### currently building → [ClipMint](https://clipmint.dev/) · [clipmint.dev](https://clipmint.dev/)
 
 <a href="https://github.com/kleZ799/clipmint"><img src="https://raw.githubusercontent.com/kleZ799/clipmint/main/assets/social-preview.png" alt="ClipMint: long videos in, vertical Shorts out" width="640"></a>
 
@@ -17,9 +17,10 @@ free, no watermark. built it solo, shipped it 38 times since august.
 - reads your views back and only changes its mind when the stats actually say so
 - one-file installers, updates itself, posts straight to youtube
 
-[how it's built](https://klez799.github.io/clipmint/case-study.html) ·
-[site](https://klez799.github.io/clipmint/) ·
-[vs opus clip](https://klez799.github.io/clipmint/compare.html)
+[clipmint.dev](https://clipmint.dev/) ·
+[how it's built](https://clipmint.dev/case-study.html) ·
+[vs opus clip](https://clipmint.dev/compare.html) ·
+[source](https://github.com/kleZ799/clipmint)
 
 ### stuff i use
 
